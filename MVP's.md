@@ -1,6 +1,6 @@
 # MVP's
 
-## Character
+## Characters
 
 - Create
 - Read
