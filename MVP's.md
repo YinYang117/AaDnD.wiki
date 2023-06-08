@@ -2,50 +2,41 @@
 
 The Minimum Viable Product (MVP) is the initial version of the Dungeons & Dragons Gaming Platform that focuses on delivering the essential features and functionality to provide a basic yet usable experience for users. The MVP serves as the foundation upon which future enhancements and iterations will be built.
 
-## Goals
+## Users
 
-The primary goals of the MVP are:
+- **Create**: Allow users to create an account.
+- **Read**: Display user account details after login.
+- **Update**: Enable users to update their account information (e.g., name, email, password).
+- **Delete**: Provide an option for users to delete their account.
 
-- **Create**: Enable users to create an account and log in to the platform.
-- **Read**: Provide a character creation tool for users to create and manage their D&D characters.
-- **Update**: Implement a virtual dice roller for gameplay mechanics.
-- **Delete**: Offer a basic chat system for players to communicate during game sessions.
-- **Update**: Include a game master (GM) toolkit with essential tools for managing the game.
+## Character Creation
 
-## Features
+- **Create**: Allow users to create a new character with details such as name, race, and class level.
+- **Read**: Display the details of the created character.
+- **Update**: Enable users to update character information (e.g., name, race, class level).
+- **Delete**: Provide an option to delete a character from the system.
 
-The MVP will include the following key features:
+## Virtual Dice Roller
 
-### Create: User Authentication
+- **Create**: Enable users to customize and create virtual dice for rolling.
+- **Read**: Display the selected dice and their roll results.
+- **Update**: Allow users to modify the dice settings (e.g., range, modifiers).
+- **Delete**: Provide an option to remove specific dice from the roller.
 
-- User registration: Users can create an account by providing their email and password.
-- User login: Registered users can log in using their credentials to access their account.
+## Chat System
 
-### Read: Character Creation Tool
+- **Create**: Allow users to send messages in the global chatroom.
+- **Read**: Display the messages in the chatroom.
+- **Update**: Enable users to edit or update their sent messages.
+- **Delete**: Provide an option to delete messages from the chat history.
 
-- Character information: Users can enter details such as character name, race, and class level.
-- Attribute allocation: Users can distribute attribute points to customize their character's abilities.
-- Character sheet: Users can view and edit their character information in a dedicated character sheet.
+## Game Master (GM) Toolkit
 
-### Update: Virtual Dice Roller
-
-- Dice selection: Users can select various types of dice (e.g., d4, d6, d20) for rolling.
-- Randomized results: The dice roller generates random results within the specified dice range.
-- History log: The dice roller keeps a history log of previous rolls for reference.
-
-### Delete: Chat System
-
-- Global chat: Users can participate in a global chatroom to interact with other players.
-- Private messaging: Users can send private messages to specific players for one-on-one conversations.
-
-### Update: Game Master Toolkit
-
-- Encounter manager: The GM can create and manage encounters, including enemy NPCs and combat mechanics.
-- Storyline editor: The GM can develop and update the game's storyline, events, and quests.
-- Session notes: The GM can take session notes to track the progress of the game and important details.
+- **Create**: Enable the GM to create new encounters, storylines, or quests.
+- **Read**: Display the created encounters, storylines, or quests.
+- **Update**: Allow the GM to modify or update existing encounters, storylines, or quests.
+- **Delete**: Provide an option to delete encounters, storylines, or quests from the GM toolkit.
 
 ## Next Steps
 
 The MVP lays the foundation for future development and expansion of the Dungeons & Dragons Gaming Platform. With the core features in place, the next steps will focus on enhancing existing functionality, addressing user feedback, and introducing additional features to enrich the gaming experience.
-
-For more detailed information about the MVP roadmap and upcoming features, please refer to the project's [Roadmap](roadmap.md) page.
