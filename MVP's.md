@@ -1,6 +1,6 @@
-# Minimum Viable Product (MVP)
+# Minimum Viable Product
 
-The Minimum Viable Product (MVP) is the initial version of the Dungeons & Dragons Gaming Platform that focuses on delivering the essential features and functionality to provide a basic yet usable experience for users. The MVP serves as the foundation upon which future enhancements and iterations will be built.
+The MVP version of the DnD Platform focuses on delivering only essential features and functionality to provide a basic, usable experience for players. Noteably, combat will be 100% verbal at first, taking place only within the "theater of the mind". This will most likely be the biggest feature to add in after MVP's are met.
 
 ## Users
 
