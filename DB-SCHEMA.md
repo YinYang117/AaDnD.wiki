@@ -1,8 +1,5 @@
 # DB SCHEMA
-This DB will use MongoDB. I (Ryan) have not yet used this DB before. Here is my best rendition of how it may look like:
-
-Users Collection
-javascript
+Thinking this DB will use MongoDB. I (Ryan) have not yet used this DB before. However, here is my idea in code, and I'll work on getting it in picture format a bit later.
 
 ```javascript
 const mongoose = require('mongoose');
