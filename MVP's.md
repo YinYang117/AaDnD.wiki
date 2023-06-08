@@ -25,7 +25,6 @@ The MVP version of the DnD Platform focuses on delivering only essential feature
 - **Create**: Allow users to create a post.
 - **Read**: Display all posts in the main feed of the home page.
 - **Update**: Enable users to edit their posts.
-- **Delete**: Provide an option for a user to delete their messages from the chat history.
 
 ## Dungeon Master Tools
 
