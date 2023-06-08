@@ -42,8 +42,6 @@ const characterSchema = new mongoose.Schema({
   mainHand: { type: String, required: true },
   offHand: { type: String, required: true },
   // clothes: { type: String, required: true }, // Maybe...
-
-
 });
 
 const Character = mongoose.model('Character', characterSchema);
