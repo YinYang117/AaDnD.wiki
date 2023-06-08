@@ -6,7 +6,7 @@ The Minimum Viable Product (MVP) is the initial version of the Dungeons & Dragon
 
 - **Create**: Allow users to create an account.
 - **Read**: Display user account details after login.
-- Low Priority: **Update**: Enable users to update their account information (e.g., name, email, password). 
+- **Update**: **Low Priority:** Enable users to update their account information (e.g., name, email, password). 
 - **Delete**: Provide an option for users to delete their account.
 
 ## Character Creation
