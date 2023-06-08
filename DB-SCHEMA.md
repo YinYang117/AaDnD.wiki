@@ -4,20 +4,18 @@ Thinking this DB will use MongoDB. I (Ryan) have not yet used this DB before. Ho
 ```javascript
 const mongoose = require('mongoose');
 
+// Users:
+
 const userSchema = new mongoose.Schema({
   username: { type: String, required: true },
   email: { type: String, required: true },
   password: { type: String, required: true },
-  // additional fields as needed
+  usertype: { type: Number, required: true },
 });
 
 const User = mongoose.model('User', userSchema);
 
-module.exports = User;
-Characters Collection
-javascript
-Copy code
-const mongoose = require('mongoose');
+// Characters:
 
 const characterSchema = new mongoose.Schema({
   name: { type: String, required: true },
@@ -30,11 +28,7 @@ const characterSchema = new mongoose.Schema({
 
 const Character = mongoose.model('Character', characterSchema);
 
-module.exports = Character;
-Posts Collection
-javascript
-Copy code
-const mongoose = require('mongoose');
+// Posts:
 
 const postSchema = new mongoose.Schema({
   content: { type: String, required: true },
@@ -44,11 +38,7 @@ const postSchema = new mongoose.Schema({
 
 const Post = mongoose.model('Post', postSchema);
 
-module.exports = Post;
-Encounters Collection
-javascript
-Copy code
-const mongoose = require('mongoose');
+// Encounters
 
 const encounterSchema = new mongoose.Schema({
   name: { type: String, required: true },
@@ -57,6 +47,4 @@ const encounterSchema = new mongoose.Schema({
 });
 
 const Encounter = mongoose.model('Encounter', encounterSchema);
-
-module.exports = Encounter;
 ```
