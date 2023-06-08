@@ -3,7 +3,8 @@ This DB will use MongoDB. I (Ryan) have not yet used this DB before. Here is my 
 
 Users Collection
 javascript
-Copy code
+
+```javascript
 const mongoose = require('mongoose');
 
 const userSchema = new mongoose.Schema({
@@ -61,3 +62,4 @@ const encounterSchema = new mongoose.Schema({
 const Encounter = mongoose.model('Encounter', encounterSchema);
 
 module.exports = Encounter;
+```
