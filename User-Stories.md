@@ -42,7 +42,7 @@
   - As a user or DM, I want to create a new post to display the results of rolling my dice, the dialouge that my character has, to ask questions as a player, post pictures, and describe combat actions.
 
 - **Read**:
-  - As a user or DM, I want to view all posts in the main feed of the home page to stay updated with the community.
+  - As a user or DM, I want to view all posts in the main feed of the home page to stay updated with the community. I want to read timestamps of when a post was edited.
 
 - **Update**:
   - As a user or DM, I want to edit my own posts if I need to make changes or corrections.
@@ -50,18 +50,19 @@
 ## Dungeon Master Tools
 
 - **Create**:
-  - As a Dungeon Master (DM), I want to create new encounters, quests, custom items, and Non-Playable Characters (NPCs) for the game.
+  - As a DM, I want to create new combat encounters, quests, custom items, and Non-Playable Characters (NPCs) for the game.
+  - As a DM, I want to be able to create a post in the main posts feed for any quest, item, NPC, or combat.
 
 - **Read**:
-  - As a DM, I want to view the created encounters, quests, items, and NPCs in the main posts feed for reference and management.
+  - As a DM, I want to view the created encounters, quests, items, and NPCs for reference and management all in one space.
 
 - **Update**:
-  - As a DM, I want to modify or update existing encounters, quests, items, and NPCs based on the evolving game.
+  - As a DM, I want to edit existing encounters, quests, items, and NPCs based on the evolving game.
 
 ## Pulling from the DnD API
 
 - **Create**:
-  - As a user, I want to create a query to the DnD API to retrieve specific information or data.
+  - As a user or DM, I want to create a query to the DnD API to retrieve specific information or data.
 
 - **Read**:
   - As a user, I want to view the results obtained from the DnD API query to access the desired information.
