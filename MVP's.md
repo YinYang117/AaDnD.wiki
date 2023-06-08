@@ -34,6 +34,11 @@ The MVP version of the DnD Platform focuses on delivering only essential feature
 - **Read**: Allows the DM to display the created encounters, quests, items, and NPCs in the main Posts feed.
 - **Update**: Allow the GM to modify or update existing encounters, quests, items, and NPC's.
 
+## Pulling from the DnD API:
+
+- **Create**: Enable users to create a query to the API
+- **Read**: Allow users to read the results
+
 ## Next Steps
 
 The MVP lays the foundation for future development and expansion of the Dungeons & Dragons Gaming Platform. With the core features in place, the next steps will focus on enhancing existing functionality, addressing user feedback, and introducing additional features to enrich the gaming experience.
