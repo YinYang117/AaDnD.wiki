@@ -7,7 +7,6 @@ The MVP version of the DnD Platform focuses on delivering only essential feature
 - **Create**: Allow users to create an account.
 - **Read**: Display user account details after login.
 - **Update**: **Low Priority:** Enable users to update their account information (e.g., name, email, password). 
-- **Delete**: **Low Priority:** Provide an option for users to delete their account.
 
 ## Character Creation
 
