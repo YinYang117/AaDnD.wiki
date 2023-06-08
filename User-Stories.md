@@ -6,13 +6,10 @@
   - As a new player, I want to be able to create an account so that I can access the DnD Gaming Platform.
 
 - **Read**:
-  - As a registered user, I want to view my account details after logging in to the platform.
+  - As a registered user, I want to be able to view my account details after logging in to the platform.
 
-- **Update**:
+- **Update**: **Low Priority**:
   - As a user, I want the ability to update my account information (e.g., name, email, password).
-
-- **Delete**:
-  - As a user, I want the option to delete my account if needed.
 
 ## Character Creation
 
